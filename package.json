@@ -1,0 +1,12 @@
+{
+  "name": "krd-rent",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SEO-friendly apartments rental site for Krasnodar with CMS",
+  "scripts": {
+    "build": "node generate.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
